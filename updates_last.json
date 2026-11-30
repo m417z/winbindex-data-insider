@@ -738,6 +738,12 @@
             "created": 1795111210,
             "title": ".NET Framework Preview Update for Windows 11 - KB5137003 (26200.9364)"
         },
+        "71ab9cfc-4bdf-48b7-b7ad-7f4ce4605cd7": {
+            "arch": "amd64",
+            "build": "26300.10075",
+            "created": 1796034007,
+            "title": "Preview Update for Windows 11 (26300.10075)"
+        },
         "71b63ff7-8c84-4957-8cab-c4783657beb2": {
             "arch": "amd64",
             "build": "17763.9488",
@@ -905,12 +911,6 @@
             "build": "20348.5773",
             "created": 1793065724,
             "title": "Cumulative Update for Microsoft server operating system version 21H2 (20348.5773)"
-        },
-        "877e90d2-258f-4882-93a8-4867d4c028aa": {
-            "arch": "arm64",
-            "build": "26220.7653",
-            "created": 1790718562,
-            "title": "Feature update for Windows Insider Preview 10.0.26220.7653 (ge_release_upr) (26220.7653)"
         },
         "87eb00ac-5c24-4a60-a005-a5bbf9f58b2f": {
             "arch": "amd64",
@@ -1122,12 +1122,6 @@
             "created": 1792435124,
             "title": ".NET Framework Security Update for Windows 11 - KB5127690 (26200.9363) (4)"
         },
-        "a59d6d31-4150-420e-9ac9-5d444d0037f2": {
-            "arch": "amd64",
-            "build": "26200.9106",
-            "created": 1790732350,
-            "title": "Windows 11, version 25H2 (26200.9106)"
-        },
         "a626bb90-3fc7-42e2-bb67-67849ba009c9": {
             "arch": "amd64",
             "build": "28120.3151",
@@ -1307,12 +1301,6 @@
             "build": "26200.10075",
             "created": 1795111237,
             "title": "Windows 11, version 25H2 (26200.10075)"
-        },
-        "bc03c91c-1240-4ab4-861f-8ccca812e563": {
-            "arch": "amd64",
-            "build": "26200.7979",
-            "created": 1790732789,
-            "title": "Windows 11, version 25H2 (26200.7979)"
         },
         "be6267be-89eb-4fda-a571-6645e3cc5baa": {
             "arch": "arm64",
@@ -1727,12 +1715,6 @@
             "build": "28000.3351",
             "created": 1792170341,
             "title": "Preview Update for Windows 11 (28000.3351)"
-        },
-        "fe1dfb57-b7fb-4c7b-846b-e08ac403234f": {
-            "arch": "amd64",
-            "build": "26100.9448",
-            "created": 1790732451,
-            "title": "Windows 11, version 24H2 (26100.9448)"
         },
         "fe57212a-6cc1-4464-8a16-e349b52e6c94": {
             "arch": "arm64",
