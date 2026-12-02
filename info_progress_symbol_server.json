@@ -1,7 +1,7 @@
 {
 "next": [
-"microsoft.identitymodel.resources.dll",
-"fc10c65403d0907e2d9f35e08b99f82f5d6148b28666660e71be91a1e823f6bc"
+"microsoft.iis.powershell.commands.resources.dll",
+"e58799f5895f25a1e6d9ace3bb1c78ba66c05d953e956ab47faf0208240afd83"
 ],
 "updates": [
 "71ab9cfc-4bdf-48b7-b7ad-7f4ce4605cd7",
