@@ -1,0 +1,38 @@
+{
+"next": [
+"ksecpkg.sys",
+"416c05c3ec7946695508f6c7fd2c1e6c91a64fc98d3ebd4c95c7ca50c054644f"
+],
+"next_updates": null,
+"pending": {},
+"retry": [
+[
+"ism.dll",
+"430861f20ab435bcc8189586fd2b6cbdb42c861366cdbf31fcd07bee4998c6ec"
+],
+[
+"isymwrapper.dll",
+"0c1203b4c01a5c99a55285c4c13dbb01948415f68321dd87ea0305b2fcb5ed06"
+],
+[
+"microsoft.ceres.docparsing.formathandlers.common.jpeginterop.dll",
+"ebfaad13cc741efb12338de190ecc924ad371fc24a8d167238fa6fb104ad4a75"
+]
+],
+"updates": [
+"71ab9cfc-4bdf-48b7-b7ad-7f4ce4605cd7",
+"f3084de7-7062-459a-bb33-289155865f68",
+"a5adbf5d-2aee-442d-900c-4eff46a2407f",
+"106c99a8-5620-4b79-b626-1d9aec13da46",
+"03a48db2-7b19-4120-a96d-c6bfc5266d45",
+"422c8f02-0670-4a20-b4be-6df672ab86a9",
+"12b40fc3-4def-42c4-8bab-dc8a213a16e6",
+"5904f74b-9130-4526-887c-d0399adb9ea7",
+"f83f95b6-3f92-47c1-b9ef-ca12e925adc0",
+"19821235-2bbb-4c37-86eb-7dc61b3f1d80",
+"1d105b27-d647-4405-8feb-29ec5acd7f0d",
+"1465fb16-3004-4cd8-8421-262019088548",
+"fdca7fca-92d0-46e8-a865-9cbff1777c5e",
+"41e49604-db29-479e-935d-2d15b2611ab3"
+]
+}
