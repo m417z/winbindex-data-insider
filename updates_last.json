@@ -984,6 +984,12 @@
             "created": 1793988011,
             "title": "Windows 11 Insider Preview 29704.1000 (rs_prerelease)"
         },
+        "9116fc5e-f3ed-48e5-9f7b-6cd70d780e24": {
+            "arch": "x86",
+            "build": "19045.7940",
+            "created": 1796811421,
+            "title": "Cumulative Update for Windows 10 Version 22H2 (19045.7940)"
+        },
         "941d6de0-fcd2-404e-8fb5-cf0ff49198f1": {
             "arch": "arm64",
             "build": "26200.9807",
@@ -1458,6 +1464,12 @@
             "created": 1796753101,
             "title": "Feature update to Microsoft server operating system, version 21H2 (20348.6016)"
         },
+        "d42661e2-97a2-4614-b18f-e9fbf014c875": {
+            "arch": "arm64",
+            "build": "19045.7940",
+            "created": 1796811421,
+            "title": "Cumulative Update for Windows 10 Version 22H2 (19045.7940)"
+        },
         "d512e719-61d2-4955-84e0-6b79110e02cd": {
             "arch": "arm64",
             "build": "26200.9711",
@@ -1649,6 +1661,12 @@
             "build": "26300.9792",
             "created": 1796076029,
             "title": "OOBE Update for Windows 11 - KB5130475 (26300.9792)"
+        },
+        "f3793716-8584-440d-9304-64ee1e643da5": {
+            "arch": "amd64",
+            "build": "19045.7940",
+            "created": 1796811421,
+            "title": "Cumulative Update for Windows 10 Version 22H2 (19045.7940)"
         },
         "f414424f-d586-43d0-8f78-2f36198dafd3": {
             "arch": "x86",
