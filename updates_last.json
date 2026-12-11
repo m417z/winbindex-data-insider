@@ -48,6 +48,12 @@
             "created": 1796407226,
             "title": "Windows 11 Insider Preview Feature Update (28120.3722)"
         },
+        "04a41f5d-788d-4c7c-90b6-ac2539c7d21d": {
+            "arch": "amd64",
+            "build": "20348.6019",
+            "created": 1796926617,
+            "title": "Feature update to Microsoft server operating system, version 21H2 (20348.6019)"
+        },
         "05cadc9a-850a-4585-9148-8d58299d4124": {
             "arch": "amd64",
             "build": "17763.8880",
@@ -174,6 +180,12 @@
             "created": 1793379654,
             "title": "Windows 11 Insider Preview Feature Update (28020.3382)"
         },
+        "13d279b2-5b10-4018-af06-3c2a187ff647": {
+            "arch": "amd64",
+            "build": "26100.34034",
+            "created": 1796928461,
+            "title": "Windows Server 2025 (26100.34034)"
+        },
         "145221e2-6b46-4ebf-b0b9-df919ec3134f": {
             "arch": "amd64",
             "build": "26100.10073",
@@ -233,6 +245,12 @@
             "build": "28020.3562",
             "created": 1795197644,
             "title": "Windows 11 Insider Preview Feature Update (28020.3562)"
+        },
+        "1a3acf67-5240-4f29-9591-39fff5e87e4e": {
+            "arch": "arm64",
+            "build": "19045.7943",
+            "created": 1796928423,
+            "title": "Feature update to Windows 10, version 22H2 (19045.7943)"
         },
         "1a797730-d7dc-41c4-963b-698d9462d592": {
             "arch": "amd64",
@@ -299,6 +317,12 @@
             "build": "26100.9725",
             "created": 1793050118,
             "title": "Windows 11, version 24H2 (26100.9725)"
+        },
+        "25f51105-3631-4315-ad10-7f3a89464a16": {
+            "arch": "amd64",
+            "build": "19045.7943",
+            "created": 1796928424,
+            "title": "Feature update to Windows 10, version 22H2 (19045.7943)"
         },
         "26284c47-9097-4c9c-9685-3b7bb99e2a1e": {
             "arch": "x86",
@@ -402,6 +426,12 @@
             "created": 1794390050,
             "title": "Cumulative Update for Windows 10 Version 22H2 (19045.7846)"
         },
+        "347696b9-5664-43fd-88f4-613bf0c7362e": {
+            "arch": "amd64",
+            "build": "26100.10251",
+            "created": 1796928392,
+            "title": "Windows 11, version 24H2 (26100.10251)"
+        },
         "35a4876a-3fa8-4b99-8d7c-75d7e13ff8eb": {
             "arch": "arm64",
             "build": "28000.3779",
@@ -425,6 +455,12 @@
             "build": "26200.9363",
             "created": 1791912169,
             "title": ".NET Framework Security Update for Windows 11 - KB5127690 (26200.9363) (3)"
+        },
+        "3765a692-3205-48c4-835a-d24ae96af4ab": {
+            "arch": "amd64",
+            "build": "26300.10185",
+            "created": 1796937587,
+            "title": "Windows 11, version 26H2 (26300.10185)"
         },
         "37a125b7-8c85-4f15-a181-ab2cda7c6751": {
             "arch": "amd64",
@@ -636,6 +672,12 @@
             "created": 1795201819,
             "title": "Windows 11 Insider Preview 29712.1000 (rs_prerelease)"
         },
+        "5b549644-338a-440b-8a0c-e3af83e37c0b": {
+            "arch": "arm64",
+            "build": "19044.7943",
+            "created": 1796926586,
+            "title": "Feature update to Windows 10, version 21H2 (19044.7943)"
+        },
         "5b5d01bf-77cf-41fd-800b-db0821ebc30b": {
             "arch": "amd64",
             "build": "26200.9807",
@@ -683,6 +725,12 @@
             "build": "26300.10008",
             "created": 1791910820,
             "title": ".NET Framework Security Update for Windows 11 - KB5127694 (26300.10008)"
+        },
+        "637f8dc6-97d4-431d-a8ee-31880eacca66": {
+            "arch": "arm64",
+            "build": "26200.10251",
+            "created": 1796928385,
+            "title": "Windows 11, version 25H2 (26200.10251)"
         },
         "63e3467c-e031-4c2d-b7c8-e32b12753247": {
             "arch": "amd64",
@@ -756,11 +804,23 @@
             "created": 1793206836,
             "title": "Windows 11, version 26H2 (26300.9818)"
         },
+        "6ca8c4f0-8237-44fb-bbf3-e932989ebd1f": {
+            "arch": "amd64",
+            "build": "26200.10251",
+            "created": 1796927632,
+            "title": "Windows 11, version 25H2 (26200.10251)"
+        },
         "6d609422-1222-4701-aca2-88acaded2a83": {
             "arch": "x86",
             "build": "17763.8281",
             "created": 1795780763,
             "title": "Cumulative Update for Windows 10 Version 1809 (17763.8281)"
+        },
+        "6ef8829c-605c-4bbe-937e-652ee8a45d2d": {
+            "arch": "amd64",
+            "build": "19045.7943",
+            "created": 1796928417,
+            "title": "Cumulative Update for Windows 10 Version 22H2 (19045.7943)"
         },
         "6f8bd7d2-36a4-4ef7-b498-93b4c95c8df4": {
             "arch": "amd64",
@@ -828,6 +888,12 @@
             "created": 1792170046,
             "title": "Preview Update for Windows 11 (28000.3351)"
         },
+        "77bbb2af-1d75-4f42-9ae4-22110982bb54": {
+            "arch": "amd64",
+            "build": "19044.7943",
+            "created": 1796926587,
+            "title": "Feature update to Windows 10, version 21H2 (19044.7943)"
+        },
         "79af0f25-9bb6-4555-a5d1-441b092ba158": {
             "arch": "arm64",
             "build": "26300.10009",
@@ -839,6 +905,12 @@
             "build": "28000.3501",
             "created": 1794334524,
             "title": "Windows 11, version 26H1 (28000.3501)"
+        },
+        "7c152129-a98d-4a50-b0db-b1e8b3d93ab9": {
+            "arch": "x86",
+            "build": "19045.7943",
+            "created": 1796928423,
+            "title": "Feature update to Windows 10, version 22H2 (19045.7943)"
         },
         "7ecc9161-99d9-44b4-8f5d-6d6af05c88d0": {
             "arch": "arm64",
@@ -1140,6 +1212,12 @@
             "created": 1794592811,
             "title": "Windows 11 Insider Preview 29708.1003 (rs_prerelease)"
         },
+        "a9d0bb40-1c2d-47dc-b05a-ce5b67539170": {
+            "arch": "amd64",
+            "build": "17763.9625",
+            "created": 1796928437,
+            "title": "Feature update to Windows 10, version 1809OB (17763.9625)"
+        },
         "a9e09df0-89c0-4f5a-81dc-99a1ee2c74f8": {
             "arch": "amd64",
             "build": "19045.7807",
@@ -1212,6 +1290,12 @@
             "created": 1791911924,
             "title": "Cumulative Update for Windows CPC OS (10.0.26200.9711) (26200.9711)"
         },
+        "af14e9b7-3dc0-42b6-b929-430fe17be501": {
+            "arch": "x86",
+            "build": "17763.9625",
+            "created": 1796927578,
+            "title": "Feature update to Windows 10, version 1809OB (17763.9625)"
+        },
         "b13f30a8-4b5d-47ef-a689-d7d026da9ad5": {
             "arch": "amd64",
             "build": "26200.9818",
@@ -1235,6 +1319,12 @@
             "build": "28000.9363",
             "created": 1791910809,
             "title": ".NET Framework Security Update for Windows 11 - KB5127691 (28000.9363)"
+        },
+        "b4a2160b-3e59-4cf3-9338-593baa0aef91": {
+            "arch": "arm64",
+            "build": "26300.10251",
+            "created": 1796926549,
+            "title": "Windows 11, version 26H2 (26300.10251)"
         },
         "b66972cd-e414-4f24-acf9-5af00f5f6271": {
             "arch": "amd64",
@@ -1302,6 +1392,12 @@
             "created": 1795111237,
             "title": "Windows 11, version 25H2 (26200.10075)"
         },
+        "bc90c329-96bd-44cf-85c3-1d82c96becce": {
+            "arch": "x86",
+            "build": "19044.7943",
+            "created": 1796926586,
+            "title": "Feature update to Windows 10, version 21H2 (19044.7943)"
+        },
         "bf882f73-feb3-425b-9208-56cb11703967": {
             "arch": "arm64",
             "build": "26300.9807",
@@ -1325,6 +1421,12 @@
             "build": "29708.1003",
             "created": 1794592806,
             "title": "Windows 11 Insider Preview 29708.1003 (rs_prerelease)"
+        },
+        "c26ea327-dda7-4514-a29c-9100063d9e48": {
+            "arch": "arm64",
+            "build": "26100.10251",
+            "created": 1796930152,
+            "title": "Windows 11, version 24H2 (26100.10251)"
         },
         "c3a9b208-4ef4-47b9-a35d-c49436347474": {
             "arch": "amd64",
@@ -1697,6 +1799,12 @@
             "build": "17763.9378",
             "created": 1793049528,
             "title": "Cumulative Update for Windows 10 Version 1809 (17763.9378)"
+        },
+        "f58c0346-8c1e-4693-bc1a-80fabfe4115a": {
+            "arch": "x86",
+            "build": "19045.7943",
+            "created": 1796928417,
+            "title": "Cumulative Update for Windows 10 Version 22H2 (19045.7943)"
         },
         "f6163648-8a06-4150-94cd-c548e29e0751": {
             "arch": "arm64",

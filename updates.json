@@ -1,0 +1,10 @@
+{
+    "builds": {
+        "3765a692-3205-48c4-835a-d24ae96af4ab": {
+            "arch": "amd64",
+            "build": "26300.10185",
+            "created": 1796937587,
+            "title": "Windows 11, version 26H2 (26300.10185)"
+        }
+    }
+}
