@@ -876,6 +876,12 @@
             "created": 1793049527,
             "title": "Cumulative Update for Windows 10 Version 1809 (17763.9378)"
         },
+        "810a97df-5b81-4ff0-8835-3b70cb44e971": {
+            "arch": "amd64",
+            "build": "26300.10251",
+            "created": 1796926522,
+            "title": "Windows 11, version 26H2 (26300.10251)"
+        },
         "814acacb-6203-4083-b0f0-21746910e3a9": {
             "arch": "amd64",
             "build": "17763.9376",
@@ -1211,6 +1217,12 @@
             "build": "26200.9818",
             "created": 1793587151,
             "title": "Preview Update for Windows 11 (26200.9818)"
+        },
+        "b1bf580f-ed4c-45c5-a757-1feb512088de": {
+            "arch": "amd64",
+            "build": "28000.3782",
+            "created": 1796925612,
+            "title": "Windows 11, version 26H1 (28000.3782)"
         },
         "b21dbf17-6aef-48be-b243-00f57c3aa136": {
             "arch": "amd64",
