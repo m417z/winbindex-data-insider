@@ -18,6 +18,12 @@
             "created": 1795122794,
             "title": "Windows 11, version 26H1 (28000.3620)"
         },
+        "0202dfa6-324f-481e-b220-15447c13e94c": {
+            "arch": "amd64",
+            "build": "28000.9364",
+            "created": 1796940270,
+            "title": ".NET Framework Preview Update for Windows 11 - KB5137005 (28000.9364) (3)"
+        },
         "02a7018c-6ad3-4177-bd5b-487c00c32031": {
             "arch": "arm64",
             "build": "29695.1001",
@@ -71,6 +77,12 @@
             "build": "26100.10073",
             "created": 1795436169,
             "title": "Critical OOBE Update for Windows 11 - KB5135000 (26100.10073) (3)"
+        },
+        "091ccde8-d4e8-4f99-a53a-aa380e29e410": {
+            "arch": "arm64",
+            "build": "26200.9366",
+            "created": 1796939451,
+            "title": ".NET Framework Security Update for Windows 11 - KB5137282 (26200.9366) (3)"
         },
         "096acf58-d51e-463f-8d35-75b9b452800c": {
             "arch": "amd64",
@@ -438,12 +450,6 @@
             "created": 1796753782,
             "title": "Windows 11, version 26H1 (28000.3779)"
         },
-        "35cf7f29-b228-4f0e-aab6-80cb6dd66495": {
-            "arch": "amd64",
-            "build": "29683.1000",
-            "created": 1791824405,
-            "title": "Windows Server Insider Preview 29683.1000 (rs_flight)"
-        },
         "3611ebd3-71da-4625-af04-12a81f4dca70": {
             "arch": "arm64",
             "build": "26300.9792",
@@ -516,6 +522,12 @@
             "created": 1793048533,
             "title": "Feature update to Windows 10, version 22H2 (19045.7811)"
         },
+        "3d5465f1-ed4d-4613-ae86-cbf3da7d2c1c": {
+            "arch": "arm64",
+            "build": "28000.3782",
+            "created": 1796973577,
+            "title": "Windows 11, version 26H1 (28000.3782)"
+        },
         "3e0e4e6d-3366-431d-b469-ad868dbf8967": {
             "arch": "amd64",
             "build": "26340.10032",
@@ -587,6 +599,12 @@
             "build": "26100.10248",
             "created": 1796752847,
             "title": "Windows 11, version 24H2 (26100.10248)"
+        },
+        "49e8fae5-9ae7-41f0-98e9-f5a3e42cc1fb": {
+            "arch": "amd64",
+            "build": "20348.6016",
+            "created": 1796983262,
+            "title": "Cumulative Update for Azure Stack HCI version 21H2 (20348.6016)"
         },
         "4d42a8b4-ae27-4d84-a904-5803d84faa26": {
             "arch": "arm64",
@@ -1020,6 +1038,12 @@
             "created": 1795197646,
             "title": "Windows 11 Insider Preview Feature Update (28020.3562)"
         },
+        "89c39250-3e8a-419e-82e5-8a48a9fa8b6a": {
+            "arch": "arm64",
+            "build": "26100.34034",
+            "created": 1796939440,
+            "title": "Security Update for Microsoft server operating system (26100.34034)"
+        },
         "8a36e986-6dcb-4d9d-8567-f8e363037a03": {
             "arch": "amd64",
             "build": "28000.3620",
@@ -1176,6 +1200,12 @@
             "created": 1791916313,
             "title": "Feature update to Windows 10, version 21H2 (19044.7807)"
         },
+        "a556105f-fe06-4c76-82fa-f8d98a14da73": {
+            "arch": "amd64",
+            "build": "26200.10253",
+            "created": 1797028415,
+            "title": "Update for Windows 11 (26200.10253)"
+        },
         "a5586753-5af2-42f5-8da6-56b7a67a5247": {
             "arch": "arm64",
             "build": "26200.9363",
@@ -1193,6 +1223,12 @@
             "build": "28000.9366",
             "created": 1796752811,
             "title": ".NET Framework Security Update for Windows 11 - KB5137297 (28000.9366)"
+        },
+        "a6bcbeb7-f8b5-434c-a241-e582334d25fe": {
+            "arch": "amd64",
+            "build": "26300.10253",
+            "created": 1797028487,
+            "title": "Update for Windows 11 (26300.10253)"
         },
         "a7553010-0768-40fa-9b27-715d8e657efb": {
             "arch": "arm64",
@@ -1397,6 +1433,12 @@
             "build": "19044.7943",
             "created": 1796926586,
             "title": "Feature update to Windows 10, version 21H2 (19044.7943)"
+        },
+        "bf58a7d0-1531-4d35-8909-cfdd114d4dbc": {
+            "arch": "arm64",
+            "build": "26200.9366",
+            "created": 1796939440,
+            "title": ".NET Framework Security Update for Windows 11 - KB5137282 (26200.9366) (2)"
         },
         "bf882f73-feb3-425b-9208-56cb11703967": {
             "arch": "arm64",
@@ -1853,6 +1895,12 @@
             "build": "26300.9974",
             "created": 1794334527,
             "title": "Windows 11, version 26H2 (26300.9974)"
+        },
+        "fa741092-9641-49dc-9689-9e598511580a": {
+            "arch": "amd64",
+            "build": "26200.9364",
+            "created": 1796983287,
+            "title": ".NET Framework Preview Update for Windows 11 - KB5137003 (26200.9364) (2)"
         },
         "fb0a90c6-cc17-4a55-832d-f23495f93aa3": {
             "arch": "amd64",
