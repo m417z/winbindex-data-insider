@@ -55,5 +55,22 @@ jobs:
           git add .
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
-          git diff-index --quiet HEAD || git commit -m "Delete data older than 180 days"
-          git push
+          if ! git diff-index --quiet HEAD; then
+            git commit -m "Delete data older than 180 days"
+            # The new objects can exceed GitHub's 2 GB push limit. Push them in parts via a temporary tag: a chain of
+            # commits, each adding a group of buckets, then a merge of the chain and HEAD. Git only skips objects that
+            # are in the trees of pushed commits' parents, so each push sends just the newly added part.
+            tag=_temp_tag_for_push
+            chain=HEAD~
+            prefixes=
+            for prefix in 0 1 2 3 4 5 6 7 8 9 a b c d e f; do
+              prefixes+=$prefix
+              tree=$(git ls-tree HEAD:by_filename_compressed | grep -P "\t[$prefixes]" | git mktree)
+              chain=$(git commit-tree "$tree" -p "$chain" -m "Temporary commit for push")
+              git push -f origin "$chain:refs/tags/$tag"
+            done
+            merge=$(git commit-tree "HEAD^{tree}" -p HEAD -p "$chain" -m "Temporary merge for push")
+            git push -f origin "$merge:refs/tags/$tag"
+            git push
+            git push origin -d "$tag"
+          fi
