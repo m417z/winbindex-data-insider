@@ -6,6 +6,12 @@
             "created": 1794247211,
             "title": "Windows 11 Insider Preview Feature Update (29704.1010)"
         },
+        "0013ec27-ff80-4d8c-9c7b-c9ece67a49c0": {
+            "arch": "arm64",
+            "build": "28020.3805",
+            "created": 1797285622,
+            "title": "Windows 11 Insider Preview Feature Update (28020.3805)"
+        },
         "00c166b7-081a-4112-a0c9-310ae684cfd1": {
             "arch": "arm64",
             "build": "28000.3620",
@@ -29,6 +35,12 @@
             "build": "26340.9767",
             "created": 1792774845,
             "title": "Windows 11 Insider Preview Feature Update (26340.9767)"
+        },
+        "030f4a6b-c88b-44f2-bc49-b20f6c77314e": {
+            "arch": "arm64",
+            "build": "29728.1002",
+            "created": 1797285607,
+            "title": "Windows 11 Insider Preview 29728.1002 (rs_prerelease)"
         },
         "0344497f-5f08-49b5-9eae-6adf91923a2e": {
             "arch": "amd64",
@@ -270,6 +282,12 @@
             "created": 1795197629,
             "title": "Windows 11 Insider Preview Feature Update (28120.3571)"
         },
+        "1c84fb64-e6c3-4c4e-81c9-9ee4e3790eb3": {
+            "arch": "amd64",
+            "build": "26320.10270",
+            "created": 1797285631,
+            "title": "Windows 11 Insider Preview Feature Update (26320.10270)"
+        },
         "1d105b27-d647-4405-8feb-29ec5acd7f0d": {
             "arch": "amd64",
             "build": "26320.10137",
@@ -420,6 +438,12 @@
             "created": 1795111208,
             "title": ".NET Framework Preview Update for Windows 11 - KB5137005 (28000.9364)"
         },
+        "33e25790-ebe8-4c54-8933-8e2e75b56296": {
+            "arch": "arm64",
+            "build": "26320.10270",
+            "created": 1797285628,
+            "title": "Windows 11 Insider Preview Feature Update (26320.10270)"
+        },
         "345e7f26-ccaf-428d-a519-47a384cbc9d0": {
             "arch": "amd64",
             "build": "19045.7846",
@@ -533,6 +557,12 @@
             "build": "28120.3722",
             "created": 1796407229,
             "title": "Windows 11 Insider Preview Feature Update (28120.3722)"
+        },
+        "42a1a4a4-a2f4-4f6d-9a54-487eb243b641": {
+            "arch": "amd64",
+            "build": "29728.1002",
+            "created": 1797285604,
+            "title": "Windows 11 Insider Preview 29728.1002 (rs_prerelease)"
         },
         "43f6843a-47f1-4eb9-9f83-e667b975d395": {
             "arch": "amd64",
@@ -1217,6 +1247,12 @@
             "build": "26300.10251",
             "created": 1796926549,
             "title": "Windows 11, version 26H2 (26300.10251)"
+        },
+        "b4f18b97-d8bf-4fa8-8c3a-61ba03d4929c": {
+            "arch": "amd64",
+            "build": "28020.3805",
+            "created": 1797285620,
+            "title": "Windows 11 Insider Preview Feature Update (28020.3805)"
         },
         "b761d9de-8997-4056-ac72-25aefbe93548": {
             "arch": "amd64",
