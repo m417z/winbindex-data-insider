@@ -1,7 +1,7 @@
 {
 "next": [
-"microsoft.hyperv.powershell.cmdlets.dll",
-"7e30b00c166c61e413fccadc47014665de7085023afe8460fc9d3f9f45a47be4"
+"msado15.dll",
+"d1d0735242be11ae46a91fefddc393b30ff579a5bf60088d2e5cb4982de14aaa"
 ],
 "next_updates": null,
 "pending": {},
@@ -9,14 +9,6 @@
 [
 "isymwrapper.dll",
 "0c1203b4c01a5c99a55285c4c13dbb01948415f68321dd87ea0305b2fcb5ed06"
-],
-[
-"launchwinapp.exe",
-"7bc325774d27c4028720517d61dc6cb2b7a2ef1c8cc777248d255d56a3157acf"
-],
-[
-"lltdio.sys",
-"b675ab1f1208abf14d63ee2b0aa7a09a67a69c47a48330256b79c4844ef248fe"
 ],
 [
 "microsoft.ceres.docparsing.formathandlers.common.configuration.dll",
@@ -31,20 +23,20 @@
 "ebfaad13cc741efb12338de190ecc924ad371fc24a8d167238fa6fb104ad4a75"
 ],
 [
+"microsoft.security.applicationid.policymanagement.policymanager.dll",
+"ec0703ea565f57f6655b5209910b4ce781a91a3996ec68498fdd73550eeb919c"
+],
+[
+"mousocoreworker.exe",
+"cf3e8acdd33216d446937fefd376f19fca23fe7176420c27d368db86b1d94822"
+],
+[
 "sysreseterr.exe",
 "1bf7b737ebc496806948342765260402cc7964be06434be2d9d379dca489aef9"
 ],
 [
-"upnpcont.exe",
-"fbfaa70e0e4d5cf0eac81489ecd0512a9a0068bd729e0a28147ce7a8affb858d"
-],
-[
 "win32kbase.sys",
 "e5107f994f6229fc6540de4bbf62f1b2f7661c443b18a4f233bc83a73bbd0d0a"
-],
-[
-"wpdshextautoplay.exe",
-"33db5a148add332dfec111450ead60b57c1dfa3abfda87a17ba34e349cd61cc3"
 ]
 ],
 "updates": null
