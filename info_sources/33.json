@@ -3186,7 +3186,7 @@
 },
 "microsoft.security.codeintegrity.dll": {
 "d2cc186618963b16e2615ad9f72faf2c818e99e11c091b3ae6170e1b08efd6dc": "vt",
-"dc8664c57928614780ac6c116fca44a68f373446ce3ade15384d32aff349337d": "pe"
+"dc8664c57928614780ac6c116fca44a68f373446ce3ade15384d32aff349337d": "vt"
 },
 "microsoft.ui.xaml.controls.dll": {
 "027960555855a207607a6c2edfdf19181f602fa5c1fcacce13be8bca41182840": "vt",
