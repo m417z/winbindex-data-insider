@@ -458,6 +458,65 @@ def update_readme_stats():
         f.write(readme)
 
 
+def push_in_parts(push_args, max_part_size=1024**3):
+    # A push of many rewritten by_filename_compressed files can exceed GitHub's
+    # 2 GB push limit. In that case, push the new buckets in parts via a
+    # temporary tag: a chain of commits, each updating another group of buckets
+    # in by_filename_compressed to their HEAD version, then a merge of the chain
+    # and HEAD. A push skips objects found at the same path in the pushed
+    # commits' parents, so each push sends just the newly updated buckets.
+    git_cmd = ['git', '-C', config.out_path]
+
+    base = subprocess.check_output(git_cmd + ['rev-parse', '@{upstream}'], text=True).rstrip('\n')
+
+    def ls_tree(*args):
+        output = subprocess.check_output(git_cmd + ['ls-tree', '-z', *args], text=True)
+        return [entry.split('\t', 1) for entry in output.split('\0')[:-1]]
+
+    def mktree(entries):
+        tree_input = ''.join(f'{info}\t{path}\0' for path, info in entries.items())
+        return subprocess.check_output(git_cmd + ['mktree', '-z'], input=tree_input, text=True).rstrip('\n')
+
+    base_blobs = {info.split()[2] for info, _ in ls_tree('-r', base, 'by_filename_compressed')}
+    bucket_sizes = {}
+    for info, path in ls_tree('-r', '-l', 'HEAD', 'by_filename_compressed'):
+        _, _, sha, size = info.split()
+        if sha not in base_blobs:
+            bucket = path.split('/')[1]
+            bucket_sizes[bucket] = bucket_sizes.get(bucket, 0) + int(size)
+
+    parts = [[]]
+    part_size = 0
+    for bucket, size in sorted(bucket_sizes.items()):
+        if parts[-1] and part_size + size > max_part_size:
+            parts.append([])
+            part_size = 0
+        parts[-1].append(bucket)
+        part_size += size
+
+    tag = '_temp_tag_for_push'
+    if len(parts) > 1:
+        buckets = {path: info for info, path in ls_tree(f'{base}:by_filename_compressed')}
+        head_buckets = {path: info for info, path in ls_tree('HEAD:by_filename_compressed')}
+        chain = base
+        # The last part is sent with the merge.
+        for part in parts[:-1]:
+            print(f'Pushing buckets {part[0]}-{part[-1]}')
+            for bucket in part:
+                buckets[bucket] = head_buckets[bucket]
+            tree = mktree({'by_filename_compressed': f'040000 tree {mktree(buckets)}'})
+            chain = subprocess.check_output(git_cmd + ['commit-tree', tree, '-p', chain, '-m', 'Temporary commit for push'], text=True).rstrip('\n')
+            subprocess.check_call(git_cmd + ['push', '-f', 'origin', f'{chain}:refs/tags/{tag}'])
+
+        merge = subprocess.check_output(git_cmd + ['commit-tree', 'HEAD^{tree}', '-p', 'HEAD', '-p', chain, '-m', 'Temporary merge for push'], text=True).rstrip('\n')
+        subprocess.check_call(git_cmd + ['push', '-f', 'origin', f'{merge}:refs/tags/{tag}'])
+
+    subprocess.check_call(git_cmd + ['push'] + push_args)
+
+    if len(parts) > 1:
+        subprocess.check_call(git_cmd + ['push', 'origin', '-d', tag])
+
+
 def commit_deploy(pr_title):
     # Make sure no accidental changes in the main repo.
     # https://stackoverflow.com/a/25149786
@@ -486,7 +545,7 @@ def commit_deploy(pr_title):
         current_time_iso = datetime.now().isoformat(timespec='seconds').replace('T', ' ')
         new_body = f'[{current_time_iso}] {pr_title}\n\n{last_commit_body}'
         subprocess.check_call(git_cmd + ['commit', '--amend', '-m', new_body])
-        subprocess.check_call(git_cmd + ['push', '--force-with-lease'])
+        push_in_parts(['--force-with-lease'])
 
         # Free disk space by removing old objects.
         subprocess.check_call(git_cmd + ['reflog', 'expire', '--expire=all', '--all'])
@@ -496,7 +555,7 @@ def commit_deploy(pr_title):
         subprocess.check_call(git_cmd + ['prune'])
     else:
         subprocess.check_call(git_cmd + ['commit', '-m', pr_title])
-        subprocess.check_call(git_cmd + ['push'])
+        push_in_parts([])
 
 
 def clean_deploy_files(pathspecs=[]):
