@@ -7,6 +7,18 @@
 "pending": {},
 "retry": [
 [
+"dxgmms1.sys",
+"bf1b5e2db78ad42eb11b6c6c8abe5f7a5c44636d20cb45cd27ff5231b2a83235"
+],
+[
+"easeofaccessdialog.exe",
+"e175eccebb2c52d7709fee208cce04cc76a79a626d81173e90e70280cabcd59a"
+],
+[
+"healthattestationclientagent.exe",
+"5943724b18380ac111e3eabd00e0207e64a59396fdcfcf2106076773e0dc8dc9"
+],
+[
 "isymwrapper.dll",
 "0c1203b4c01a5c99a55285c4c13dbb01948415f68321dd87ea0305b2fcb5ed06"
 ],
@@ -23,16 +35,16 @@
 "ebfaad13cc741efb12338de190ecc924ad371fc24a8d167238fa6fb104ad4a75"
 ],
 [
-"microsoft.security.applicationid.policymanagement.policymanager.dll",
-"ec0703ea565f57f6655b5209910b4ce781a91a3996ec68498fdd73550eeb919c"
+"mstsc.exe",
+"a1ce10e62cd098958f3f98b355241b1bdb4b6bb7302cc9d98cee0a209c1cc7c7"
 ],
 [
-"mousocoreworker.exe",
-"cf3e8acdd33216d446937fefd376f19fca23fe7176420c27d368db86b1d94822"
+"netstat.exe",
+"74b74821ac9b7e0c1c8a7f0a1fd82e76eb3f5d24b282a01b790f79150775ed68"
 ],
 [
-"sysreseterr.exe",
-"1bf7b737ebc496806948342765260402cc7964be06434be2d9d379dca489aef9"
+"wermgr.exe",
+"41ed19eafafea83990cbcd73ccfa462c87a644bb44e799cc7a282d6b92528910"
 ],
 [
 "win32kbase.sys",
