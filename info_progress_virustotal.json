@@ -1,22 +1,14 @@
 {
 "next": [
-"msado15.dll",
-"d1d0735242be11ae46a91fefddc393b30ff579a5bf60088d2e5cb4982de14aaa"
+"msv1_0.dll",
+"611fca9dc7b1c68d28909b9a2a5bf7c237ca3a11e59ff4139ca7335c43898ec6"
 ],
 "next_updates": null,
 "pending": {},
 "retry": [
 [
-"dxgmms1.sys",
-"bf1b5e2db78ad42eb11b6c6c8abe5f7a5c44636d20cb45cd27ff5231b2a83235"
-],
-[
 "easeofaccessdialog.exe",
 "e175eccebb2c52d7709fee208cce04cc76a79a626d81173e90e70280cabcd59a"
-],
-[
-"healthattestationclientagent.exe",
-"5943724b18380ac111e3eabd00e0207e64a59396fdcfcf2106076773e0dc8dc9"
 ],
 [
 "isymwrapper.dll",
@@ -33,22 +25,6 @@
 [
 "microsoft.ceres.docparsing.formathandlers.common.jpeginterop.dll",
 "ebfaad13cc741efb12338de190ecc924ad371fc24a8d167238fa6fb104ad4a75"
-],
-[
-"mstsc.exe",
-"a1ce10e62cd098958f3f98b355241b1bdb4b6bb7302cc9d98cee0a209c1cc7c7"
-],
-[
-"netstat.exe",
-"74b74821ac9b7e0c1c8a7f0a1fd82e76eb3f5d24b282a01b790f79150775ed68"
-],
-[
-"wermgr.exe",
-"41ed19eafafea83990cbcd73ccfa462c87a644bb44e799cc7a282d6b92528910"
-],
-[
-"win32kbase.sys",
-"e5107f994f6229fc6540de4bbf62f1b2f7661c443b18a4f233bc83a73bbd0d0a"
 ]
 ],
 "updates": null
