@@ -732,6 +732,12 @@
             "created": 1793379643,
             "title": "Windows 11 Insider Preview Feature Update (26340.9843)"
         },
+        "6853776c-8167-4c70-ac0f-fabcd1bdadba": {
+            "arch": "amd64",
+            "build": "29728.1002",
+            "created": 1797613317,
+            "title": "Windows 11 Insider Preview 29728.1002 (rs_prerelease) (2)"
+        },
         "695fbadf-12b5-4fbd-97b5-f509745fe072": {
             "arch": "amd64",
             "build": "22631.7654",
@@ -821,6 +827,12 @@
             "build": "28120.3302",
             "created": 1792775718,
             "title": "Windows 11 Insider Preview Feature Update (28120.3302)"
+        },
+        "7301e1e6-746b-42f5-9c53-f78f7890380d": {
+            "arch": "amd64",
+            "build": "26300.10011",
+            "created": 1797616830,
+            "title": ".NET Framework Security Update for Windows 11 - KB5137299 (26300.10011) (2)"
         },
         "7353dd21-faf8-43ff-acaa-d542a5229294": {
             "arch": "amd64",
@@ -1073,12 +1085,6 @@
             "build": "26200.10253",
             "created": 1797028415,
             "title": "Update for Windows 11 (26200.10253)"
-        },
-        "a5586753-5af2-42f5-8da6-56b7a67a5247": {
-            "arch": "arm64",
-            "build": "26200.9363",
-            "created": 1792435124,
-            "title": ".NET Framework Security Update for Windows 11 - KB5127690 (26200.9363) (4)"
         },
         "a5adbf5d-2aee-442d-900c-4eff46a2407f": {
             "arch": "arm64",

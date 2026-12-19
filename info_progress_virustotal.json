@@ -7,8 +7,12 @@
 "pending": {},
 "retry": [
 [
-"easeofaccessdialog.exe",
-"e175eccebb2c52d7709fee208cce04cc76a79a626d81173e90e70280cabcd59a"
+"cscript.exe",
+"0322973263449a9a2d5644bcadad510761c1acc3f36ea53253aa21c976646e09"
+],
+[
+"dismapi.dll",
+"23e312258a375bcd1ba40bce38e804e8bad3ee5fee92338c15536e65d6f88522"
 ],
 [
 "isymwrapper.dll",
@@ -25,6 +29,10 @@
 [
 "microsoft.ceres.docparsing.formathandlers.common.jpeginterop.dll",
 "ebfaad13cc741efb12338de190ecc924ad371fc24a8d167238fa6fb104ad4a75"
+],
+[
+"uusfailover.dll",
+"bceea141d0d61609e9cac68dc7dea2c82af91b5418fc624f3c6d194736e77032"
 ]
 ],
 "updates": null
