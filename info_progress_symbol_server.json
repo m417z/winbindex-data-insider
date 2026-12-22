@@ -1,12 +1,4 @@
 {
-"next": [
-"vmfirmwarehcl.dll",
-"1c9038b66f493a4dc6cce55fc7022ad865e93c19c7c79c8193f2374efe69fef1"
-],
-"updates": [
-"c5671cb0-d567-4ff0-8ec9-d6155be03b62",
-"b11722e8-7b1b-4604-b9b5-fb1ed594dbb0",
-"8049e98f-a661-4080-8224-74c2250fbaa9",
-"6a9302f0-e96c-4ff3-8713-354b398f1300"
-]
+"next": null,
+"updates": []
 }

@@ -3849,8 +3849,8 @@
 "00d841690a88f1051a238f67aacce905e8a59c86070f215a8d31fa3e68c6bf35": "vt"
 },
 "wcimage.dll": {
-"00f49bb98163d3f35e05c47e507e6a35afcbfdb737ea455d732ede163fe2afeb": "delta",
-"0607fb9f1eaaeb1a822059b489bda7322b8be8a11f129ecae544bbcd1cb25bfc": "delta",
+"00f49bb98163d3f35e05c47e507e6a35afcbfdb737ea455d732ede163fe2afeb": "delta+",
+"0607fb9f1eaaeb1a822059b489bda7322b8be8a11f129ecae544bbcd1cb25bfc": "delta+",
 "064594ca0378e8addbecfeeea69668d1d89939588faf2e7492b1b85569bee20f": "delta+",
 "082afed0290cd80cdbc8b90bd107e57c4baf38064b5c8fb446934c2ecaeaa293": "delta",
 "085df52acdf86fdd83fcf620615bbb583f230b6ffc9e84e6c61dc6d06bf7901a": "delta+",
