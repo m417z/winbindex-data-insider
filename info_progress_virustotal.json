@@ -7,6 +7,14 @@
 "pending": {},
 "retry": [
 [
+"appinfo.dll",
+"543791ab85b7a62831ae08f99f5521bf78502b671a60095caac7199e05a36fda"
+],
+[
+"getmac.exe",
+"d1c816d59034d7172908b09047d08ff74ba239af2883e9cdac65460dab644c54"
+],
+[
 "isymwrapper.dll",
 "0c1203b4c01a5c99a55285c4c13dbb01948415f68321dd87ea0305b2fcb5ed06"
 ],
@@ -23,18 +31,13 @@
 "ebfaad13cc741efb12338de190ecc924ad371fc24a8d167238fa6fb104ad4a75"
 ],
 [
-"ntlmshared.dll",
-"969001cd6f4820bbbcd68ba4689f4fd830bd3fc1ed130b42c7ca737669e359f3"
-],
-[
 "osclient.net.dll",
 "f62f7eb96f8ddc93a755af31bb0eb4a236aa26967f46a25c4e333f4440f2bb5f"
+],
+[
+"ucconfigtask.exe",
+"1eab5c05db92a4681a195d8969b64df534cedfd6c8b31aed7920054615f51386"
 ]
 ],
-"updates": [
-"c5671cb0-d567-4ff0-8ec9-d6155be03b62",
-"b11722e8-7b1b-4604-b9b5-fb1ed594dbb0",
-"8049e98f-a661-4080-8224-74c2250fbaa9",
-"6a9302f0-e96c-4ff3-8713-354b398f1300"
-]
+"updates": null
 }
