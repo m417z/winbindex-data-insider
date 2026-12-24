@@ -1,23 +1,11 @@
 {
 "next": [
-"passthruparser.sys",
-"6a19c340eec589368d748020a7741b46c6205407c3446364fd5a2e3096c60f5b"
+"prnfldr.dll",
+"ec3ed01c1dd750897f13876da6aae7d4d56f7a37eb8a9a2b7ac21b598379a772"
 ],
 "next_updates": null,
 "pending": {},
 "retry": [
-[
-"appinfo.dll",
-"543791ab85b7a62831ae08f99f5521bf78502b671a60095caac7199e05a36fda"
-],
-[
-"appxprovider.dll",
-"6ecd4034fd3700ab94e713931a5a0e9980c8029c6c6f9baf3e68e6fc957643e5"
-],
-[
-"genericprovider.dll",
-"c033075754dd81aa9afe6d616be831044e475115b313d9da49d561c776ef6a06"
-],
 [
 "isymwrapper.dll",
 "0c1203b4c01a5c99a55285c4c13dbb01948415f68321dd87ea0305b2fcb5ed06"
@@ -35,20 +23,16 @@
 "ebfaad13cc741efb12338de190ecc924ad371fc24a8d167238fa6fb104ad4a75"
 ],
 [
-"offlinesetupprovider.dll",
-"491e905770591977280bbbfd36a9be5eef325ad07f5809a0847276524c0b5cc6"
-],
-[
 "osclient.net.dll",
 "f62f7eb96f8ddc93a755af31bb0eb4a236aa26967f46a25c4e333f4440f2bb5f"
 ],
 [
-"smiprovider.dll",
-"9ab1bec1070b17508e1218e57c129b4c8ecf94e5567221ee2bf7e3f2ccb08417"
+"portcls.sys",
+"b5653738f10aaf7de61d99969a3c17c5f78ca4a9d866ca4f3c0f0c148a3daef3"
 ],
 [
-"unattendprovider.dll",
-"1911d9046689a52e70c5207666403e325b79e4ad42509a32a2ffb65461894e16"
+"printerprotocolprovider.dll",
+"e73d1f9c41f7fe61588a771718669d361e9235ee051daf3cb8fc5f023647e954"
 ]
 ],
 "updates": null
