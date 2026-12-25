@@ -1,7 +1,7 @@
 {
 "next": [
-"prnfldr.dll",
-"ec3ed01c1dd750897f13876da6aae7d4d56f7a37eb8a9a2b7ac21b598379a772"
+"repair-bde.exe",
+"6ec6fe69e94ce47f880968dbed9f7a2449032ad19b7e7e6473ee5e8ccc34bd2f"
 ],
 "next_updates": null,
 "pending": {},
@@ -27,12 +27,8 @@
 "f62f7eb96f8ddc93a755af31bb0eb4a236aa26967f46a25c4e333f4440f2bb5f"
 ],
 [
-"portcls.sys",
-"b5653738f10aaf7de61d99969a3c17c5f78ca4a9d866ca4f3c0f0c148a3daef3"
-],
-[
-"printerprotocolprovider.dll",
-"e73d1f9c41f7fe61588a771718669d361e9235ee051daf3cb8fc5f023647e954"
+"rasmans.dll",
+"9ad6a9e6f9b8a815cf899234082f432c00b08284c3f099a73cc11defc79bf4c2"
 ]
 ],
 "updates": null
