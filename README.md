@@ -1,18 +1,18 @@
 ## Indexed Files
 
 <!--FileStats-->
-Total amount of supported PE files: 1,435,240
+Total amount of supported PE files: 1,382,724
 
-* No information: 3,598
-* Delta file information (multiple links): 210,998
-* Delta file information: 511,669
-* PE file information: 437,481
-* Full information (VirusTotal): 271,494
+* No information: 3,595
+* Delta file information (multiple links): 208,257
+* Delta file information: 484,914
+* PE file information: 420,023
+* Full information (VirusTotal): 265,935
 * Full information (file): 0
 
 Some stats:
 
 * 99.7% of files with a link
-* 85.0% of files with a single link
-* 49.4% of files with full information
+* 84.7% of files with a single link
+* 49.6% of files with full information
 <!--/FileStats-->
