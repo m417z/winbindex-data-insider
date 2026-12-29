@@ -151,6 +151,7 @@ file_names_zero_timestamp = {
     '*.interop.dll',
     '*.winmd',
     'microsoft.ink.dll',
+    'srmlib.dll',
 }
 
 file_hashes_zero_timestamp = {
