@@ -1,7 +1,7 @@
 {
 "next": [
-"ubpm.dll",
-"18c0bfa2a3fde776b6515c310f8638c2b94239a71bfe7d1e8a0882b830523654"
+"vfpext.sys",
+"19b009615c1ce4f2e72f178150b5ae23f1a375f7a2177bba8e0e208f0c0b6109"
 ],
 "next_updates": null,
 "pending": {},
@@ -27,8 +27,16 @@
 "f62f7eb96f8ddc93a755af31bb0eb4a236aa26967f46a25c4e333f4440f2bb5f"
 ],
 [
-"twinui.dll",
-"734b5ba25822a317c0eca69c2fb8f5cf98c1a87d65b05bb60880a34fc9892e7a"
+"usbhub.sys",
+"5e1e13fc2739af51122734870bf686eeebeba0fc00977ced9dbc9999f0a35a67"
+],
+[
+"usbhub.sys",
+"91c16169e4e47297f7f937ae2b12cb123156757b4f97de1b727f277fb0d5f3c5"
+],
+[
+"usbscan.sys",
+"3db979881a6021ba4c6e25660ff6292f2a246e99ab400d2f5c77a8652598557f"
 ]
 ],
 "updates": null
