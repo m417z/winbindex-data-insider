@@ -1,7 +1,7 @@
 {
 "next": [
-"vfpext.sys",
-"19b009615c1ce4f2e72f178150b5ae23f1a375f7a2177bba8e0e208f0c0b6109"
+"wevtapi.dll",
+"4afe1bcebd0356fd354383dfaa7150e83a3d732098d30a100f9be55cb0a90c14"
 ],
 "next_updates": null,
 "pending": {},
@@ -28,15 +28,11 @@
 ],
 [
 "usbhub.sys",
-"5e1e13fc2739af51122734870bf686eeebeba0fc00977ced9dbc9999f0a35a67"
-],
-[
-"usbhub.sys",
 "91c16169e4e47297f7f937ae2b12cb123156757b4f97de1b727f277fb0d5f3c5"
 ],
 [
-"usbscan.sys",
-"3db979881a6021ba4c6e25660ff6292f2a246e99ab400d2f5c77a8652598557f"
+"wdfldr.sys",
+"6228e442a6505ecad175643cfc0c1e664b7ecbe179f84d268648ba3fd602d5e9"
 ]
 ],
 "updates": null
