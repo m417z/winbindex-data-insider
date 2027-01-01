@@ -1,7 +1,7 @@
 {
 "next": [
-"wevtapi.dll",
-"4afe1bcebd0356fd354383dfaa7150e83a3d732098d30a100f9be55cb0a90c14"
+"windows.internal.shell.broker.dll",
+"c0aeb7b5ef517c0af46ce0713806dd619180bda9c60791f479ecdd0b254dca31"
 ],
 "next_updates": null,
 "pending": {},
@@ -29,10 +29,6 @@
 [
 "usbhub.sys",
 "91c16169e4e47297f7f937ae2b12cb123156757b4f97de1b727f277fb0d5f3c5"
-],
-[
-"wdfldr.sys",
-"6228e442a6505ecad175643cfc0c1e664b7ecbe179f84d268648ba3fd602d5e9"
 ]
 ],
 "updates": null
