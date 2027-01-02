@@ -1,7 +1,7 @@
 {
 "next": [
-"windows.internal.shell.broker.dll",
-"c0aeb7b5ef517c0af46ce0713806dd619180bda9c60791f479ecdd0b254dca31"
+"wininetlui.dll",
+"6598ba6d8341f8afaf62c8e56fd2bac37b412baac4395838842cacfef8b0374d"
 ],
 "next_updates": null,
 "pending": {},
@@ -27,8 +27,8 @@
 "f62f7eb96f8ddc93a755af31bb0eb4a236aa26967f46a25c4e333f4440f2bb5f"
 ],
 [
-"usbhub.sys",
-"91c16169e4e47297f7f937ae2b12cb123156757b4f97de1b727f277fb0d5f3c5"
+"windows.media.protection.playready.dll",
+"891de1231d562d89dd16550a75f9cde0b2211866fdf7613d5786d76774813763"
 ]
 ],
 "updates": null
